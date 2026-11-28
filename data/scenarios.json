@@ -1,0 +1,42 @@
+{
+  "reference": {
+    "description": "Données sans modification"
+  },
+  "latence_30ms": {
+    "description": "Latence maximale de 30 ms au lieu de 40",
+    "parametres": { "L_max_ms": 30 }
+  },
+  "carbone_500": {
+    "description": "Prix du carbone à 500 euros par tonne",
+    "parametres": { "lambda_prix_carbone_EUR_par_tonne": 500 }
+  },
+  "demande_plus_30": {
+    "description": "Demande augmentée de 30 %",
+    "facteur_demande": 1.3
+  },
+  "sans_STO": {
+    "description": "Stockholm ne peut pas être ouvert",
+    "sites_interdits": ["STO"]
+  },
+  "panne_STO": {
+    "description": "Stockholm tombe en panne après l'investissement",
+    "sites_en_panne": ["STO"]
+  },
+  "sans_coupure": {
+    "description": "Les entraînements ne peuvent pas être coupés",
+    "parametres": { "N_max_coupures": 0 }
+  },
+  "batteries_x3": {
+    "description": "Batteries trois fois plus grandes",
+    "taille_batteries": 3
+  },
+  "resistant": {
+    "description": "Sites capables de tout servir si l'un d'eux tombe en panne",
+    "parametres": { "resister_a_une_panne": 1 }
+  },
+  "resistant_panne_STO": {
+    "description": "Sites résistants, puis panne de Stockholm",
+    "parametres": { "resister_a_une_panne": 1 },
+    "sites_en_panne": ["STO"]
+  }
+}

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Gurobi : ne jamais versionner une licence
+*.lic
+gurobi.log
+*.lp
+*.mps
+*.ilp
+
+# Sorties générées
+resultats/
+tests/*
+rapport/
+
+# Éditeur / système
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

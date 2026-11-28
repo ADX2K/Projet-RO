@@ -1,0 +1,4 @@
+job_k,puissance_p_kW,travail_W_kWh,heure_debut_a_UTC,heure_fin_b_UTC
+T1,5000,40000,0,23
+T2,3000,24000,6,22
+T3,8000,64000,0,23

@@ -1,0 +1,6 @@
+# Réglages de Streamlit pour ce projet
+[browser]
+gatherUsageStats = false   # aucune statistique envoyée
+
+[server]
+showEmailPrompt = false    # pas de demande d e-mail au premier lancement

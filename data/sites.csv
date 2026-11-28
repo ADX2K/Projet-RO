@@ -1,0 +1,6 @@
+site_id,ville,pays,lat,lon,capacite_K_kW,PUE,cout_ouverture_f_MEUR
+PAR,Paris,France,48.8566,2.3522,30000,1.54,22
+FRA,Francfort,Allemagne,50.1109,8.6821,30000,1.54,25
+DUB,Dublin,Irlande,53.3498,-6.2603,30000,1.54,24
+STO,Stockholm,Suede,59.3293,18.0686,30000,1.54,18
+TUN,Tunis,Tunisie,36.8065,10.1815,30000,1.54,12

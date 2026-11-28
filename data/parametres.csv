@@ -1,0 +1,14 @@
+parametre,valeur,unite
+e_kWh_par_requete,0.00024,kWh/req
+rho_reserve,0.2,-
+lambda_prix_carbone_EUR_par_tonne,90,EUR/t
+L_max_ms,40,ms
+B_budget_MEUR,70,MEUR
+E_seuil_non_servi,0.05,-
+N_max_coupures,2,-
+R_cout_redemarrage_EUR,2000,EUR
+penalite_non_servi_EUR_par_req,0.001,EUR/req
+amortissement_annees,5,ans
+penalite_entrainement_abandonne_EUR,100000,EUR
+premier_demarrage_facture,1,1=oui 0=non
+resister_a_une_panne,0,1=oui 0=non

@@ -1,0 +1,1 @@
+"""Application web du projet."""
